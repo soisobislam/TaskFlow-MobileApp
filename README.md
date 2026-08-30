@@ -5,6 +5,8 @@ TaskFlow is a modern **Employee Management System** built with **Laravel** and *
 The system uses a **RESTful API with Laravel Sanctum authentication** to securely connect the Flutter application with the Laravel backend.
 
 ---
+## Here you can download the apk file for the app and view screenshots of pages
+https://drive.google.com/drive/folders/1qygABh5PY2p7KGcKFHI-n0goRMf17znr?usp=drive_link
 
 ## 🚀 Project Overview
 
